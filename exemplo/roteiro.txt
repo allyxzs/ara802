@@ -1,0 +1,8 @@
+Roteiro de gravação da SUA voz (ARA 802)
+========================================
+1. O rato roeu a roupa do rei de Roma.
+2. A mesa de mixagem guarda a minha voz com carinho.
+3. Hoje o céu está limpo e o vento sopra do sul.
+
+Antes de gravar qualquer voz, confira o checklist de consentimento:
+./bin/ara802 roteiro
